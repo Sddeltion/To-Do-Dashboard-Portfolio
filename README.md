@@ -18,4 +18,16 @@ Een taakbeheer-webapplicatie gebouwd met PHP, MySQL, HTML, CSS en JavaScript.
 - JavaScript
 
 ---
+
+# Inloggen
+
+Om de applicatie te testen kun je de volgende demo-account gebruiken:
+
+**Gebruikersnaam:** demo
+
+**Wachtwoord:** Test12345
+
+## Database
+
+Importeer eerst `tododtbse.sql` in phpMyAdmin en pas indien nodig de database-instellingen aan in `database.php`.
 Ron Cruz
